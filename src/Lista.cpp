@@ -134,3 +134,18 @@ int Lista::contarElementos()
     }
     return total;
 }
+
+bool Lista::buscarVenta(string id_venta, Venta &encontrada)
+{
+    pnodo aux = cabeza;
+    while (aux != NULL)
+    {
+        if (aux->valor.id_venta == id_venta)
+        {
+            encontrada = aux->valor;
+            return true;
+        }
+        aux = aux->siguiente;
+    }
+    return false;
+}

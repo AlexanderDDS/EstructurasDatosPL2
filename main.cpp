@@ -184,6 +184,33 @@ void mostrar_ventas()
     }
 }
 
+
+void buscar_venta()
+{
+    string idBuscado;
+    cout << ">> Introduzca el ID de la venta (ej. V21508): ";
+    cin >> idBuscado;
+
+    Venta ventaEncontrada;
+    Centro *centroEncontrado = arbolCentros.buscarVenta(idBuscado, ventaEncontrada);
+
+    if (centroEncontrado == NULL)
+    {
+        cout << ">> No existe ninguna venta con el ID " << idBuscado << "." << endl;
+    }
+    else
+    {
+        cout << "\nVENTA ENCONTRADA" << endl;
+        cout << "----------------------------------------------" << endl;
+        cout << "Centro    : " << centroEncontrado->id_centro << " - " << centroEncontrado->localidad << endl;
+        cout << "ID Venta  : " << ventaEncontrada.id_venta << endl;
+        cout << "Pizza     : " << ventaEncontrada.cod_pizza << endl;
+        cout << "Categoria : " << ventaEncontrada.categoria << endl;
+        cout << "Unidades  : " << ventaEncontrada.unidades << endl;
+        cout << "Fecha     : " << ventaEncontrada.fecha_venta << endl;
+    }
+}
+
 void mostrar_menu()
 {
     cout << "BIENVENIDO A PIZZA NAPOLI" << endl;
@@ -222,7 +249,7 @@ void mostrar_menu()
         }
         case 4:
         {
-
+            buscar_venta();
             break;
         }
         case 5:

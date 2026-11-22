@@ -25,6 +25,7 @@ public:
     Venta valorActual();
     void recorrerLista();
     int contarElementos();
+    bool buscarVenta(std::string id_venta,Venta &encontrada);
 };
 
 #endif

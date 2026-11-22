@@ -271,3 +271,33 @@ void mostrar(Centro &c)
 {
     cout << c.id_centro << " (" << c.localidad << "), ";
 }
+
+Centro* ABB::buscarVenta(string idVenta, Venta &ventaEncontrada)
+{
+    return auxBuscarVenta(raiz, idVenta, ventaEncontrada);
+}
+
+Centro* ABB::auxBuscarVenta(NodoABB *nodo, string idVenta, Venta &ventaEncontrada)
+{
+    if (nodo == NULL)
+    {
+        return NULL;
+    }
+
+    // Buscar en la lista de ventas del centro actual
+    if (nodo->centro.lista_ventas != NULL &&
+        nodo->centro.lista_ventas->buscarVenta(idVenta, ventaEncontrada))
+    {
+        return &(nodo->centro);
+    }
+
+    // Si no está, buscar en el subárbol izquierdo
+    Centro *encontradoIzq = auxBuscarVenta(nodo->izquierdo, idVenta, ventaEncontrada);
+    if (encontradoIzq != NULL)
+    {
+        return encontradoIzq;
+    }
+
+    // Si tampoco está, buscar en el subárbol derecho
+    return auxBuscarVenta(nodo->derecho, idVenta, ventaEncontrada);
+}

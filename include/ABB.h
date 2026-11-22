@@ -37,12 +37,14 @@ class ABB
         void inOrden(void (*func)(Centro&), NodoABB *nodo=NULL, bool r=true);
         void preOrden(void (*func)(Centro&), NodoABB *nodo=NULL, bool r=true);
         void postOrden(void (*func)(Centro&), NodoABB *nodo=NULL, bool r=true);
+        Centro* buscarVenta(std::string idVenta, Venta &ventaEncontrada);
 
     private:
         // Funciones auxiliares
         void podar(NodoABB* &);
         void auxContador(NodoABB*);
         void auxAltura(NodoABB*, int);
+        Centro* auxBuscarVenta(NodoABB *nodo, std::string idVenta, Venta &ventaEncontrada);
 };
 
 #endif
