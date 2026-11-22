@@ -11,7 +11,7 @@ private:
     friend class Lista;
 
 public:
-    NodoLista(int v, NodoLista *sig = NULL);
+    NodoLista(Venta v, NodoLista *sig = NULL);
     ~NodoLista();
 };
 typedef NodoLista *pnodo;

@@ -1,11 +1,8 @@
 #include "NodoABB.h"
 
-NodoABB::NodoABB()
+NodoABB::NodoABB(Centro cent, NodoABB *izq, NodoABB *der)
 {
-    //ctor
-}
-
-NodoABB::~NodoABB()
-{
-    //dtor
+    centro = cent;
+    izquierdo = izq;
+    derecho = der;
 }

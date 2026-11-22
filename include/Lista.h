@@ -1,6 +1,10 @@
 #ifndef LISTA_H
 #define LISTA_H
+#include <string>
 #include "NodoLista.h"
+
+class NodoLista;
+typedef NodoLista *pnodo;
 
 class Lista
 {
@@ -11,8 +15,8 @@ public:
     Lista();
     ~Lista();
 
-    void insertarNodo(std::string id_venta);
-    void borrarNodo(int v);
+    void insertarNodo(Venta v);
+    void borrarNodo(std::string id_venta);
     bool listaVacia();
     void esCabeza();
     void esFinal();
@@ -20,6 +24,7 @@ public:
     bool esActual();
     Venta valorActual();
     void recorrerLista();
+    int contarElementos();
 };
 
 #endif

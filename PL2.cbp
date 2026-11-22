@@ -47,7 +47,7 @@
 		<Unit filename="src/NodoABB.cpp" />
 		<Unit filename="src/NodoLista.cpp" />
 		<Unit filename="src/napoli.cpp">
-			<Option target="&lt;{~None~}&gt;" />
+			<Option target="Debug" />
 		</Unit>
 		<Extensions />
 	</Project>

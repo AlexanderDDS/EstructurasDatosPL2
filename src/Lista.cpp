@@ -1,3 +1,4 @@
+#include <iostream>
 #include "Lista.h"
 
 using namespace std;
@@ -17,6 +18,7 @@ Lista::~Lista()
         delete aux;
     }
     actual = NULL;
+    final = NULL;
 }
 
 void Lista::insertarNodo(Venta v)
@@ -99,11 +101,10 @@ bool Lista::esActual()
     return actual != NULL;
 }
 
-int Lista::valorActual()
+Venta Lista::valorActual()
 {
     return actual->valor;
 }
-
 
 void Lista::recorrerLista()
 {
@@ -112,8 +113,24 @@ void Lista::recorrerLista()
 
     while(aux)
     {
-        cout << aux->valor << "-> ";
+        cout << "[" << aux->valor.id_venta
+             << " | " << aux->valor.cod_pizza
+             << " | " << aux->valor.categoria
+             << " | " << aux->valor.unidades
+             << " | " << aux->valor.fecha_venta << "]" << endl;
         aux = aux->siguiente;
     }
     cout << endl;
+}
+
+int Lista::contarElementos()
+{
+    int total = 0;
+    pnodo aux = cabeza;
+    while (aux)
+    {
+        total++;
+        aux = aux->siguiente;
+    }
+    return total;
 }

@@ -5,13 +5,17 @@
 
 class NodoABB
 {
-    public:
-        NodoABB();
-        virtual ~NodoABB();
-
-    protected:
-
     private:
+        // Miembros:
+        Centro centro;
+        NodoABB *izquierdo;
+        NodoABB *derecho;
+        friend class ABB;
+
+    public:
+        // Constructor:
+        NodoABB(Centro cent, NodoABB *izq = NULL, NodoABB *der = NULL);
+
 };
 
-#endif // NODOABB_H
+#endif

@@ -1,26 +1,32 @@
 #ifndef NAPOLI_H_INCLUDED
 #define NAPOLI_H_INCLUDED
 
-#include "Lista.h"
 #include <string>
 
-struct Pizzeria
-{
-    int id_pizzeria;
-    std::string localidad;
-    Lista lista_ventas;
+class Lista;
 
-    Pizzeria();
+struct Centro
+{
+    int id_centro;
+    std::string localidad;
+    Lista* lista_ventas;
+
+    Centro();
 };
 
 struct Venta
 {
-    int id_pizzeria;
+    int id_centro;
     std::string id_venta;
-    std::string localidad;
-    Lista lista_ventas;
+    std::string cod_pizza;
+    std::string categoria;
+    int unidades;
+    std::string fecha_venta;
 
-    Pizzeria(std::string id_pizzeria);
+    Venta();
+    Venta(int centro);
 };
+
+#include "Lista.h"
 
 #endif
