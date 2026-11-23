@@ -1,9 +1,9 @@
 # depslib dependency file v1.0
-1795379534 source:c:\users\sotil\documents\codeblocks\pl2\src\lista.cpp
+1795388610 source:c:\users\sotil\documents\codeblocks\pl2\src\lista.cpp
 	<iostream>
 	"Lista.h"
 
-1795379297 c:\users\sotil\documents\codeblocks\pl2\include\lista.h
+1795388610 c:\users\sotil\documents\codeblocks\pl2\include\lista.h
 	<string>
 	"NodoLista.h"
 

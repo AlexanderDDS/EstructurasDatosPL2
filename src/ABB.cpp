@@ -117,10 +117,8 @@ void ABB::borrar(const int idCentro)
                         nodo = nodo->derecho;
                     }
                 }
-                // Intercambiar valores de no a borrar u nodo encontrado
-                // y continuar, cerrando el bucle. El nodo encontrado no tiene
-                // por qué ser un nodo hoja, cerrando el bucle nos aseguramos
-                // de que sólo se eliminan nodos hoja.
+                // Intercambiar valores de no a borrar u nodo encontrado y continuar, cerrando el bucle. El nodo encontrado no tiene
+                // por qué ser un nodo hoja, cerrando el bucle nos aseguramos de que sólo se eliminan nodos hoja.
                 aux = actual->centro;
                 actual->centro = nodo->centro;
                 nodo->centro = aux;

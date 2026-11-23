@@ -37,7 +37,7 @@ string alinear(string texto, int ancho)
 
 bool localidadYaUsada(string loc, string usadas[], int cantidad)
 {
-    for (int i = 0; i < cantidad; ++i)
+    for (int i = 0; i < cantidad; i++)
     {
         if (usadas[i] == loc)
         {
@@ -70,7 +70,7 @@ void creacion_inicial()
 
     cout << "Creando el ABB con " << N_CENTROS << " centros:" << endl;
 
-    for (int i = 0; i < N_CENTROS; ++i)
+    for (int i = 0; i < N_CENTROS; i++)
     {
         Centro c;
         while (idUsado[c.id_centro] || localidadYaUsada(c.localidad, localidadesUsadas, i))
@@ -98,7 +98,7 @@ void creacion_inicial()
          << alinear("Fecha |", 14)
          << endl;
     cout << string(73, '-') << endl;
-    for (int i = 0; i < N_VENTAS; ++i)
+    for (int i = 0; i < N_VENTAS; i++)
     {
         int centroElegido = idsCentros[rand() % N_CENTROS];
         ventasNuevas[i] = Venta(centroElegido);
@@ -115,7 +115,7 @@ void creacion_inicial()
     cout << "Pulse Enter para distribuir las ventas" << endl;
     cin.get();
 
-    for (int i = 0; i < N_VENTAS; ++i)
+    for (int i = 0; i < N_VENTAS; i++)
     {
         Centro* destino = arbolCentros.buscar(ventasNuevas[i].id_centro);
         if (destino != NULL && destino->lista_ventas != NULL)
@@ -153,7 +153,6 @@ void insertar_centro()
     Centro nuevoCentro;
     nuevoCentro.id_centro = idNuevo;
     nuevoCentro.localidad = localidadNueva;
-    nuevoCentro.lista_ventas = new Lista();
 
     arbolCentros.insertar(nuevoCentro);
     cout << ">> Centro " << idNuevo << " (" << localidadNueva << ") insertado correctamente con su lista de ventas vacia." << endl;
