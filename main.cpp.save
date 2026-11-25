@@ -192,7 +192,7 @@ void borraCentro(){
         cout << ">> No existe ningun centro con el ID " << idBuscado << "." << endl;
     }else{
         arbolCentros.borrar(idBuscado);
-        cout << ">> El centro con ningun centro con el ID " << idBuscado << "." << endl;
+        cout << ">> Se ha borrado el centro con el ID " << idBuscado << "." << endl;
     }
 
 }
