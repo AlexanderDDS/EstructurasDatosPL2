@@ -82,3 +82,49 @@
 	<iostream>
 	"Lista.h"
 
+1795618272 source:c:\users\usuario\documents\github\estructurasdatospl2\main.cpp
+	<iostream>
+	<ctime>
+	<cstdlib>
+	<string>
+	"napoli.h"
+	"NodoABB.h"
+	"ABB.h"
+
+1795419617 c:\users\usuario\documents\github\estructurasdatospl2\include\napoli.h
+	<string>
+	"Lista.h"
+
+1795419617 c:\users\usuario\documents\github\estructurasdatospl2\include\lista.h
+	<string>
+	"NodoLista.h"
+
+1795419617 c:\users\usuario\documents\github\estructurasdatospl2\include\nodolista.h
+	"napoli.h"
+
+1795419617 c:\users\usuario\documents\github\estructurasdatospl2\include\nodoabb.h
+	"napoli.h"
+
+1795419617 c:\users\usuario\documents\github\estructurasdatospl2\include\abb.h
+	"NodoABB.h"
+	<iostream>
+
+1795419617 source:c:\users\usuario\documents\github\estructurasdatospl2\src\abb.cpp
+	"ABB.h"
+
+1795419617 source:c:\users\usuario\documents\github\estructurasdatospl2\src\lista.cpp
+	<iostream>
+	"Lista.h"
+
+1795419617 source:c:\users\usuario\documents\github\estructurasdatospl2\src\napoli.cpp
+	"napoli.h"
+	<cstdlib>
+	<ctime>
+	<string>
+
+1795419617 source:c:\users\usuario\documents\github\estructurasdatospl2\src\nodoabb.cpp
+	"NodoABB.h"
+
+1795419617 source:c:\users\usuario\documents\github\estructurasdatospl2\src\nodolista.cpp
+	"NodoLista.h"
+

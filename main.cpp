@@ -184,6 +184,18 @@ void mostrar_ventas()
     }
 }
 
+void borraCentro(){
+    int idBuscado = leerEnteroSeguro(">> Introduzca el ID del centro: ");
+    Centro* centroEncontrado = arbolCentros.buscar(idBuscado);
+    if (centroEncontrado == NULL)
+    {
+        cout << ">> No existe ningun centro con el ID " << idBuscado << "." << endl;
+    }else{
+        arbolCentros.borrar(idBuscado);
+        cout << ">> Se ha borrado el centro con el ID " << idBuscado << "." << endl;
+    }
+
+}
 
 void buscar_venta()
 {
@@ -239,7 +251,7 @@ void mostrar_menu()
         }
         case 2:
         {
-
+            borraCentro();
             break;
         }
         case 3:
