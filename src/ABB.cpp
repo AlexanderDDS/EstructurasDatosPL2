@@ -272,32 +272,45 @@ void mostrar(Centro &c)
     cout << c.id_centro << " (" << c.localidad << "), ";
 }
 
-Centro* ABB::buscarVenta(string idVenta, Venta &ventaEncontrada)
+//Función recursiva que busca una venta en el árbol. Si encuentra la venta en uno de los nodos (centros), la asigna a un puntero que recibió como
+//parámetro, y devuelve el centro.
+Centro* ABB::buscarPorVenta(string idVenta, Venta* &ventaEncontrada, NodoABB *nodo, bool r)
 {
-    return auxBuscarVenta(raiz, idVenta, ventaEncontrada);
-}
-
-Centro* ABB::auxBuscarVenta(NodoABB *nodo, string idVenta, Venta &ventaEncontrada)
-{
-    if (nodo == NULL)
+    if (raiz == NULL)
     {
+        cout<<"Arbol vacio"<<endl;
         return NULL;
     }
-
+    if(r) nodo = raiz;
+    if (nodo == NULL) return NULL;
     // Buscar en la lista de ventas del centro actual
-    if (nodo->centro.lista_ventas != NULL &&
-        nodo->centro.lista_ventas->buscarVenta(idVenta, ventaEncontrada))
+    if (nodo->centro.lista_ventas != NULL)
     {
-        return &(nodo->centro);
+        ventaEncontrada = nodo->centro.lista_ventas->buscar(idVenta);
+        if (ventaEncontrada != NULL)
+        {
+            return &(nodo->centro);
+        }
     }
 
     // Si no está, buscar en el subárbol izquierdo
-    Centro *encontradoIzq = auxBuscarVenta(nodo->izquierdo, idVenta, ventaEncontrada);
-    if (encontradoIzq != NULL)
+    if(nodo->izquierdo)
     {
-        return encontradoIzq;
+        Centro* encontradoIzq = buscarPorVenta(idVenta, ventaEncontrada, nodo->izquierdo, false);
+        if (encontradoIzq != NULL)
+        {
+            return encontradoIzq;
+        }
+    }
+    // Si tampoco está, buscar en el subárbol derecho
+    if (nodo->derecho)
+    {
+        Centro* encontradoDer = buscarPorVenta(idVenta, ventaEncontrada, nodo->derecho, false);
+        if (encontradoDer != NULL)
+        {
+            return encontradoDer;
+        }
     }
 
-    // Si tampoco está, buscar en el subárbol derecho
-    return auxBuscarVenta(nodo->derecho, idVenta, ventaEncontrada);
+    return NULL;
 }

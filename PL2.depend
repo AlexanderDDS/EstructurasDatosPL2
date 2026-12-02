@@ -1,11 +1,12 @@
 # depslib dependency file v1.0
-1795388610 source:c:\users\sotil\documents\codeblocks\pl2\src\lista.cpp
+1796027031 source:c:\users\sotil\documents\codeblocks\pl2\src\lista.cpp
 	<iostream>
 	"Lista.h"
 
-1795388610 c:\users\sotil\documents\codeblocks\pl2\include\lista.h
+1796025250 c:\users\sotil\documents\codeblocks\pl2\include\lista.h
 	<string>
 	"NodoLista.h"
+	"napoli.h"
 
 1795379311 c:\users\sotil\documents\codeblocks\pl2\include\nodolista.h
 	"napoli.h"
@@ -32,14 +33,14 @@
 	"NodoABB.h"
 	"ABB.h"
 
-1795374799 c:\users\sotil\documents\codeblocks\pl2\include\abb.h
+1796238957 c:\users\sotil\documents\codeblocks\pl2\include\abb.h
 	"NodoABB.h"
 	<iostream>
 
-1795374818 source:c:\users\sotil\documents\codeblocks\pl2\src\abb.cpp
+1796238833 source:c:\users\sotil\documents\codeblocks\pl2\src\abb.cpp
 	"ABB.h"
 
-1795373636 source:c:\users\sotil\documents\codeblocks\pl2\src\napoli.cpp
+1796023572 source:c:\users\sotil\documents\codeblocks\pl2\src\napoli.cpp
 	"napoli.h"
 	<cstdlib>
 	<ctime>

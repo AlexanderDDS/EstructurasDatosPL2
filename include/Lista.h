@@ -2,6 +2,7 @@
 #define LISTA_H
 #include <string>
 #include "NodoLista.h"
+#include "napoli.h"
 
 class NodoLista;
 typedef NodoLista *pnodo;
@@ -25,7 +26,7 @@ public:
     Venta valorActual();
     void recorrerLista();
     int contarElementos();
-    bool buscarVenta(std::string id_venta,Venta &encontrada);
+    Venta* buscar(std::string id_venta);
 };
 
 #endif

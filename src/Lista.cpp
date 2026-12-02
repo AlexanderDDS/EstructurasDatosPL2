@@ -135,17 +135,17 @@ int Lista::contarElementos()
     return total;
 }
 
-bool Lista::buscarVenta(string id_venta, Venta &encontrada)
+Venta* Lista::buscar(string id_venta)
 {
+    Venta* encontrada = NULL;
     pnodo aux = cabeza;
-    while (aux != NULL)
+    while (aux != NULL && encontrada == NULL)
     {
         if (aux->valor.id_venta == id_venta)
         {
-            encontrada = aux->valor;
-            return true;
+            encontrada = &aux->valor;
         }
         aux = aux->siguiente;
     }
-    return false;
+    return encontrada;
 }

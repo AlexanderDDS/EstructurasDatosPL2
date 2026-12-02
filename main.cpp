@@ -184,7 +184,7 @@ void mostrar_ventas()
     }
 }
 
-void borraCentro(){
+void borrar_centro(){
     int idBuscado = leerEnteroSeguro(">> Introduzca el ID del centro: ");
     Centro* centroEncontrado = arbolCentros.buscar(idBuscado);
     if (centroEncontrado == NULL)
@@ -203,8 +203,8 @@ void buscar_venta()
     cout << ">> Introduzca el ID de la venta (ej. V21508): ";
     cin >> idBuscado;
 
-    Venta ventaEncontrada;
-    Centro *centroEncontrado = arbolCentros.buscarVenta(idBuscado, ventaEncontrada);
+    Venta *ventaEncontrada;
+    Centro *centroEncontrado = arbolCentros.buscarPorVenta(idBuscado, ventaEncontrada, NULL, true);
 
     if (centroEncontrado == NULL)
     {
@@ -215,12 +215,17 @@ void buscar_venta()
         cout << "\nVENTA ENCONTRADA" << endl;
         cout << "----------------------------------------------" << endl;
         cout << "Centro    : " << centroEncontrado->id_centro << " - " << centroEncontrado->localidad << endl;
-        cout << "ID Venta  : " << ventaEncontrada.id_venta << endl;
-        cout << "Pizza     : " << ventaEncontrada.cod_pizza << endl;
-        cout << "Categoria : " << ventaEncontrada.categoria << endl;
-        cout << "Unidades  : " << ventaEncontrada.unidades << endl;
-        cout << "Fecha     : " << ventaEncontrada.fecha_venta << endl;
+        cout << "ID Venta  : " << ventaEncontrada->id_venta << endl;
+        cout << "Pizza     : " << ventaEncontrada->cod_pizza << endl;
+        cout << "Categoria : " << ventaEncontrada->categoria << endl;
+        cout << "Unidades  : " << ventaEncontrada->unidades << endl;
+        cout << "Fecha     : " << ventaEncontrada->fecha_venta << endl;
     }
+}
+
+void extraer_venta()
+{
+
 }
 
 void mostrar_menu()
@@ -251,7 +256,7 @@ void mostrar_menu()
         }
         case 2:
         {
-            borraCentro();
+            borrar_centro();
             break;
         }
         case 3:
@@ -266,10 +271,20 @@ void mostrar_menu()
         }
         case 5:
         {
-
+            extraer_venta();
             break;
         }
         case 6:
+        {
+
+            break;
+        }
+        case 7:
+        {
+
+            break;
+        }
+        case 8:
         {
 
             break;

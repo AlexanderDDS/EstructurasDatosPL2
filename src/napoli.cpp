@@ -9,7 +9,7 @@ static bool idVentaUsado[100000] = {false};
 
 Centro::Centro()
 {
-    string localidades[20] = {"Móstoles", "Alcalá", "Leganés", "Fuenlabrada", "Getafe", "Alcorcón", "Torrejón", "Parla",
+    string localidades[20] = {"Mostoles", "Alcala", "Leganes", "Fuenlabrada", "Getafe", "Alcorcon", "Torrejon", "Parla",
                               "Alcobendas", "Coslada", "Pozuelo", "Rivas", "Valdemoro", "Majadahonda", "Aranjuez", "Arganda",
                               "Boadilla", "Pinto", "Colmenar", "Tres Cantos"
                              };
